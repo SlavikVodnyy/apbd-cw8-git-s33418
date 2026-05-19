@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("apbd-cw8-git-s33418")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+331196be2d9a80addf3379f2b5295a854ad229b2")]
 [assembly: System.Reflection.AssemblyProductAttribute("apbd-cw8-git-s33418")]
 [assembly: System.Reflection.AssemblyTitleAttribute("apbd-cw8-git-s33418")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
